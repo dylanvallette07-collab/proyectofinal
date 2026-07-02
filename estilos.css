@@ -1,12 +1,13 @@
 *{
-    margin:0;
-    padding:0;
+    margin:0%;
+    padding:0%;
     box-sizing:border-box;
 }
 
 body{
     background-color:#f4f4f4;
      background-image:url(./patron-transparente-vector-sobre-fondo-naranja-dia-internacional-trabajo-herramientas_718585-375.avif);
+       font-family: Arial, sans-serif;
 }
 header{
     background-color:#0e2d7b;
@@ -38,7 +39,7 @@ nav a{
     color:#0f2a6d;
     margin-bottom:20px;
 }
-.cards{
+.cartas{
     display:flex;
     justify-content:center;
     gap:20px;
@@ -53,20 +54,14 @@ nav a{
     padding:20px;
     text-align:center;
 }
-.carta img{
-    width:100px;
-    height:100px;
-    margin-bottom:15px;
-}
 .carta h3{
     color:#0f2a6d;
     margin-bottom:10px;
 }
-
 footer{
     background-color:#0f2a6d;
     color:white;
     text-align:center;
-    padding:15px;
-    margin-top:30px;
+    padding:20px;
+    margin-top:35px;
 }
