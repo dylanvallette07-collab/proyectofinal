@@ -1,0 +1,143 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Arial, sans-serif;
+    background-color:#f4f4f4;
+    background-image:url(./patron-transparente-vector-sobre-fondo-naranja-dia-internacional-trabajo-herramientas_718585-375.avif);
+    background-size:cover;
+    background-position:center;
+    color:#333;
+}
+header{
+    background-color:#0e2d7b;
+    padding:20px;
+    text-align:center;
+}
+header h1{
+    color:white;
+    margin-bottom:15px;
+}
+nav{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+nav a:hover{
+    color:#cfd8ff;
+}
+main{
+    padding:30px;
+}
+.presentacion,
+.titulo{
+    text-align:center;
+    width:80%;
+    margin:40px auto;
+}
+.presentacion h2,
+.titulo h2{
+    color:#052a73;
+    font-size:35px;
+    margin-bottom:20px;
+}
+.presentacion p,
+.titulo p{
+    font-size:20px;
+    line-height:30px;
+}
+.cartas,
+.contenedor{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+.carta{
+    background:white;
+    width:300px;
+    border:2px solid #052a73;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+}
+.carta h3{
+    color:#052a73;
+    margin-bottom:15px;
+}
+.carta p{
+    line-height:28px;
+}
+.tabla{
+    width:90%;
+    margin:30px auto;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+th{
+    background:#052a73;
+    color:white;
+    padding:15px;
+}
+td{
+    border:1px solid #ccc;
+    padding:15px;
+    background:white;
+}
+.foto{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+.foto img{
+    width:400px;
+    border-radius:10px;
+    border:2px solid #052a73;
+}
+input,
+textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #999;
+    border-radius:8px;
+    font-size:16px;
+}
+button,
+input[type="submit"]{
+    background:#052a73;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+}
+button:hover,
+input[type="submit"]:hover{
+    background:#0e2d7b;
+}
+.redes{
+    width:50px;
+    margin:10px;
+}
+footer{
+    background:#052a73;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
