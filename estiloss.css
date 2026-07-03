@@ -1,6 +1,6 @@
 /*elimina los margenes y rellenos*/
 *{
-    margin:0;/*externo*/
+    margin:0;/*espaacio externo*/
     padding:0;/*interno*/
     box-sizing:border-box;
 }
@@ -30,7 +30,7 @@ nav{
     justify-content:center; /*centra los enlaces*/
     gap:20px; /*espacio entre enlaces*/
 }
-/*enlaces del menu*/
+/*enlaces del menu */
 nav a{
     color:white;
     text-decoration:none; /*quita el subrayado*/
@@ -41,25 +41,24 @@ nav a:hover{
 }
 /*contenido principal de la pAagina*/
 main{
-    padding:30px;
+    padding:0;
 }
 .presentacion,
 .titulo{
     text-align:center;
-    width:80%;
+    width:80%;/*ancho*/
     margin:40px auto;
 }
 .presentacion h2,
 .titulo h2{
     color:#052a73;
-    font-size:35px;
+    font-size:35px;/*tamaño de letra*/
     margin-bottom:20px;
 }
 /*parrafos de las secciones*/
 .presentacion p,
 .titulo p{
-    font-size:20px;
-    line-height:30px;
+    font-size:20px;/*tamaño de la letra*/
 }
 /*contenedor de las tarjetas*/
 .cartas,
@@ -67,7 +66,6 @@ main{
     display:flex;
     justify-content:center;
     gap:20px;
-    flex-wrap:wrap;
     margin-top:30px;
 }
 /*diseño de cada tarjeta*/
@@ -75,7 +73,7 @@ main{
     background:white;
     width: 200px;
     border:2px solid #052a73;
-    border-radius:15px;
+    border-radius:15px;/*redondea*/
     padding:20px;
     text-align:center;
 }
@@ -84,7 +82,7 @@ main{
     margin-bottom:15px;
 }
 .carta p{
-    line-height:28px;
+    line-height:28px;/*espacio entre linea del texto*/
 }
 /*contenedor de la tabla*/
 .tabla{
@@ -112,7 +110,7 @@ td{
     display:flex;
     justify-content:center;
     gap:20px;
-    flex-wrap:wrap;
+    flex-wrap:wrap;/*se acomode en linea cuando no ahi espacio*/
     margin-top:30px;
 }
 .foto img{
