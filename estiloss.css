@@ -1,7 +1,7 @@
 /*elimina los margenes y rellenos*/
 *{
-    margin:0;
-    padding:0;
+    margin:0;/*externo*/
+    padding:0;/*interno*/
     box-sizing:border-box;
 }
 /*estilos generales de la pagina*/
@@ -26,16 +26,14 @@ header h1{
 }
 /*navegacion*/
 nav{
-    display:flex; /* coloca los enlaces en una fila */
-    justify-content:center; /* centra los enlaces */
-    gap:20px; /* espacio entre enlaces */
-    flex-wrap:wrap; /* permite que bajen de línea si no entran */
+    display:flex;
+    justify-content:center; /*centra los enlaces*/
+    gap:20px; /*espacio entre enlaces*/
 }
 /*enlaces del menu*/
 nav a{
     color:white;
-    text-decoration:none; /* quita el subrayado */
-    font-weight:bold; /* texto en negrita */
+    text-decoration:none; /*quita el subrayado*/
 }
 /*cambia el color cuando pasa el mouse*/
 nav a:hover{
@@ -75,7 +73,7 @@ main{
 /*diseño de cada tarjeta*/
 .carta{
     background:white;
-    width:300px;
+    width: 200px;
     border:2px solid #052a73;
     border-radius:15px;
     padding:20px;
