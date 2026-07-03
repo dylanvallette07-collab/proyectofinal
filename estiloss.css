@@ -22,7 +22,6 @@ header{
 /*título principal del encabezado*/
 header h1{
     color:white;
-    margin-bottom:15px;
 }
 /*navegacion*/
 nav{
@@ -41,7 +40,7 @@ nav a:hover{
 }
 /*contenido principal de la pAagina*/
 main{
-    padding:0;
+    padding:0%;
 }
 .presentacion,
 .titulo{
@@ -64,8 +63,8 @@ main{
 .cartas,
 .contenedor{
     display:flex;
-    justify-content:center;
-    gap:20px;
+    justify-content:center;/*lo centra dentro del contenedor*/
+    gap:20px;/*espacio entre los elementos*/
     margin-top:30px;
 }
 /*diseño de cada tarjeta*/
@@ -79,20 +78,11 @@ main{
 }
 .carta h3{
     color:#052a73;
-    margin-bottom:15px;
-}
-.carta p{
-    line-height:28px;/*espacio entre linea del texto*/
-}
-/*contenedor de la tabla*/
-.tabla{
-    width:90%;
-    margin:30px auto;
 }
 /*estilos generales de la tabla*/
 table{
     width:100%;
-    border-collapse:collapse;
+    border-collapse:collapse;/*para que se vea un solo borde*/
 }
 /*encabezados de la tabla*/
 th{
@@ -134,7 +124,6 @@ input[type="submit"]{
     border:none;
     padding:12px 25px;
     border-radius:8px;
-    cursor:pointer;
     font-size:18px;
 }
 /*tamaño de los iconos de redes sociales*/
