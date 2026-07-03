@@ -1,39 +1,47 @@
+/*elimina los margenes y rellenos*/
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
 }
+/*estilos generales de la pagina*/
 body{
-    font-family:Arial, sans-serif;
+    font-family:arial, sans-serif; /*letra*/
     background-color:#f4f4f4;
     background-image:url(./patron-transparente-vector-sobre-fondo-naranja-dia-internacional-trabajo-herramientas_718585-375.avif);
-    background-size:cover;
-    background-position:center;
+    background-size:cover; /*hace que la imagen cubra toda la pantalla*/
+    background-position:center; /*centra la imagen*/
     color:#333;
 }
+/*encabezado de la pagina*/
 header{
     background-color:#0e2d7b;
     padding:20px;
     text-align:center;
 }
+/*título principal del encabezado*/
 header h1{
     color:white;
     margin-bottom:15px;
 }
+/*navegacion*/
 nav{
-    display:flex;
-    justify-content:center;
-    gap:20px;
-    flex-wrap:wrap;
+    display:flex; /* coloca los enlaces en una fila */
+    justify-content:center; /* centra los enlaces */
+    gap:20px; /* espacio entre enlaces */
+    flex-wrap:wrap; /* permite que bajen de línea si no entran */
 }
+/*enlaces del menu*/
 nav a{
     color:white;
-    text-decoration:none;
-    font-weight:bold;
+    text-decoration:none; /* quita el subrayado */
+    font-weight:bold; /* texto en negrita */
 }
+/*cambia el color cuando pasa el mouse*/
 nav a:hover{
     color:#cfd8ff;
 }
+/*contenido principal de la pAagina*/
 main{
     padding:30px;
 }
@@ -49,11 +57,13 @@ main{
     font-size:35px;
     margin-bottom:20px;
 }
+/*parrafos de las secciones*/
 .presentacion p,
 .titulo p{
     font-size:20px;
     line-height:30px;
 }
+/*contenedor de las tarjetas*/
 .cartas,
 .contenedor{
     display:flex;
@@ -62,6 +72,7 @@ main{
     flex-wrap:wrap;
     margin-top:30px;
 }
+/*diseño de cada tarjeta*/
 .carta{
     background:white;
     width:300px;
@@ -77,19 +88,23 @@ main{
 .carta p{
     line-height:28px;
 }
+/*contenedor de la tabla*/
 .tabla{
     width:90%;
     margin:30px auto;
 }
+/*estilos generales de la tabla*/
 table{
     width:100%;
     border-collapse:collapse;
 }
+/*encabezados de la tabla*/
 th{
     background:#052a73;
     color:white;
     padding:15px;
 }
+/*celdas de la tabla*/
 td{
     border:1px solid #ccc;
     padding:15px;
@@ -126,14 +141,12 @@ input[type="submit"]{
     cursor:pointer;
     font-size:18px;
 }
-button:hover,
-input[type="submit"]:hover{
-    background:#0e2d7b;
-}
+/*tamaño de los iconos de redes sociales*/
 .redes{
     width:50px;
     margin:10px;
 }
+/*pie de pagina*/
 footer{
     background:#052a73;
     color:white;
