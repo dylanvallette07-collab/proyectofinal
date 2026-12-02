@@ -1,96 +1,96 @@
-/*elimina los margenes y rellenos*/
 *{
-    margin:0;/*espaacio externo*/
-    padding:0;/*interno*/
+    margin:0;
+    padding:0;
     box-sizing:border-box;
 }
-/*estilos generales de la pagina*/
 body{
-    font-family:arial, sans-serif; /*letra*/
+    font-family:Arial, sans-serif;
     background-color:#f4f4f4;
-    background-image:url(./img/patron-transparente-vector-sobre-fondo-naranja-dia-internacional-trabajo-herramientas_718585-375.avif);
-    background-size:cover; /*hace que la imagen cubra toda la pantalla*/
-    background-position:center; /*centra la imagen*/
+    background-image:url(./patron-transparente-vector-sobre-fondo-naranja-dia-internacional-trabajo-herramientas_718585-375.avif);
+    background-size:cover;
+    background-position:center;
     color:#333;
 }
-/*encabezado de la pagina*/
 header{
     background-color:#0e2d7b;
     padding:20px;
     text-align:center;
 }
-/*título principal del encabezado*/
 header h1{
     color:white;
+    margin-bottom:15px;
 }
-/*navegacion*/
+
 nav{
     display:flex;
-    justify-content:center; /*centra los enlaces*/
-    gap:20px; /*espacio entre enlaces*/
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
 }
-/*enlaces del menu */
 nav a{
     color:white;
-    text-decoration:none; /*quita el subrayado*/
+    text-decoration:none;
+    font-weight:bold;
 }
-/*cambia el color cuando pasa el mouse*/
 nav a:hover{
     color:#cfd8ff;
 }
-/*contenido principal de la pAagina*/
 main{
-    padding:0%;
+    padding:30px;
 }
 .presentacion,
 .titulo{
     text-align:center;
-    width:80%;/*ancho*/
+    width:80%;
     margin:40px auto;
 }
 .presentacion h2,
 .titulo h2{
     color:#052a73;
-    font-size:35px;/*tamaño de letra*/
+    font-size:35px;
     margin-bottom:20px;
 }
-/*parrafos de las secciones*/
 .presentacion p,
 .titulo p{
-    font-size:20px;/*tamaño de la letra*/
+    font-size:20px;
+    line-height:30px;
 }
-/*contenedor de las tarjetas*/
 .cartas,
 .contenedor{
     display:flex;
-    justify-content:center;/*lo centra dentro del contenedor*/
-    gap:20px;/*espacio entre los elementos*/
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
     margin-top:30px;
 }
-/*diseño de cada tarjeta*/
 .carta{
     background:white;
-    width: 200px;
+    width:300px;
     border:2px solid #052a73;
-    border-radius:15px;/*redondea*/
+    border-radius:15px;
     padding:20px;
     text-align:center;
 }
 .carta h3{
     color:#052a73;
+    margin-bottom:15px;
 }
-/*estilos generales de la tabla*/
+.carta p{
+    line-height:28px;
+}
+.tabla{
+    width:90%;
+    margin:30px auto;
+}
 table{
     width:100%;
-    border-collapse:collapse;/*para que se vea un solo borde*/
+    border-collapse:collapse;
 }
-/*encabezados de la tabla*/
 th{
     background:#052a73;
     color:white;
     padding:15px;
 }
-/*celdas de la tabla*/
 td{
     border:1px solid #ccc;
     padding:15px;
@@ -100,7 +100,7 @@ td{
     display:flex;
     justify-content:center;
     gap:20px;
-    flex-wrap:wrap;/*se acomode en linea cuando no ahi espacio*/
+    flex-wrap:wrap;
     margin-top:30px;
 }
 .foto img{
@@ -124,14 +124,17 @@ input[type="submit"]{
     border:none;
     padding:12px 25px;
     border-radius:8px;
+    cursor:pointer;
     font-size:18px;
 }
-/*tamaño de los iconos de redes sociales*/
+button:hover,
+input[type="submit"]:hover{
+    background:#0e2d7b;
+}
 .redes{
     width:50px;
     margin:10px;
 }
-/*pie de pagina*/
 footer{
     background:#052a73;
     color:white;
