@@ -1,7 +1,7 @@
 /*elimina los margenes y rellenos*/
 *{
-    margin:0;/*espaacio externo*/
-    padding:0;/*interno*/
+    margin: 0px;/*espaacio externo*/
+    padding: 0px;/*interno*/
     box-sizing:border-box;
 }
 /*estilos generales de la pagina*/
@@ -120,7 +120,7 @@ input[type="submit"]{
 }
 /*tamaño de los iconos de redes sociales*/
 .redes{
-    width:50px;
+    width:40px;
     margin:10px;
 }
 /*pie de pagina*/
