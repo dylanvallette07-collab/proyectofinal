@@ -1,0 +1,48 @@
+/*margenes y rellenos*/
+* {
+    margin: 0px;
+    /*espaacio externo*/
+
+}
+
+/*estilos generales de la pagina*/
+body {
+    font-family: arial, sans-serif;
+    /*letra*/
+    background-image: url(./vecteezy_beautiful-abstract-blue-background-for-use-in-design_36593880.JPG);
+}
+
+.cuerpo {
+    display: flex;
+    /*oranisa y distribulle*/
+    /*padre*/
+    margin: 0;
+    margin-top: 1em;
+}
+
+aside {
+    background-color: rgb(20, 47, 69);
+    color: #fff0f0;
+    padding: 5px;
+    border-radius: 8px;
+    margin-left: 80px;
+}
+
+input,
+textarea {
+    width: 50%;
+    /*la cosa blanca del nombre/apellido etc*/
+    margin: 10px;
+    /*espacio*/
+}
+
+button,
+input[type="submit"] {
+    background: #f7f701;
+    color: white;
+    margin-left: 35%;
+}
+
+#cantidad {
+    background-color: #fff15a;
+}
