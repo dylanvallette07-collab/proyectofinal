@@ -33,14 +33,16 @@ aside {
 
 }
 
-input,
-textarea/*mismo estilo sin repetir cod*/ {
+input {
     width: 50%;
     /*la cosa blanca del nombre/apellido etc*/
     margin: 10px;
     /*espacio*/
 }
-
+textarea{
+    margin: 10PX;
+    width: 90%;
+}
 button,
 input[type="submit"]/*es para indicar q solo es el submit*/ {
     background: #f7f701;
@@ -51,4 +53,5 @@ input[type="submit"]/*es para indicar q solo es el submit*/ {
 
 #cantidad /*id*/{
     background-color: #fff15a;
+    width: 50%;
 }
