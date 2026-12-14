@@ -29,7 +29,7 @@ aside {
 }
 
 input,
-textarea {
+textarea/*mismo estilo sin repetir cod*/ {
     width: 50%;
     /*la cosa blanca del nombre/apellido etc*/
     margin: 10px;
@@ -37,12 +37,12 @@ textarea {
 }
 
 button,
-input[type="submit"] {
+input[type="submit"]/*es para indicar q solo es el submit*/ {
     background: #f7f701;
     color: white;
     margin-left: 35%;
 }
 
-#cantidad {
+#cantidad /*id*/{
     background-color: #fff15a;
 }
