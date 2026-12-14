@@ -13,9 +13,7 @@ body {
 }
 
 .cuerpo {
-    display: flex;
-    /*oranisa y distribulle*/
-    /*padre*/
+    display: flex;/*oranisa y distribulle*/
     margin: 0;
     margin-top: 1em;
 }
