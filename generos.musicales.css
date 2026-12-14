@@ -1,6 +1,6 @@
 /*margenes y rellenos*/
 * {
-    margin: 0px;
+    margin: 0;
     /*espaacio externo*/
 
 }
@@ -10,12 +10,16 @@ body {
     font-family: arial, sans-serif;
     /*letra*/
     background-image: url(./vecteezy_beautiful-abstract-blue-background-for-use-in-design_36593880.JPG);
+    
 }
 
 .cuerpo {
     display: flex;/*oranisa y distribulle*/
-    margin: 0;
+    margin: 0 auto;
     margin-top: 1em;
+    max-width: 950px;/*ancho max a la caja*/
+    background-color: rgb(0, 187, 255);
+    border-radius: 10px;    
 }
 
 aside {
@@ -39,6 +43,7 @@ input[type="submit"]/*es para indicar q solo es el submit*/ {
     background: #f7f701;
     color: white;
     margin-left: 35%;
+    max-width: 100px;
 }
 
 #cantidad /*id*/{
