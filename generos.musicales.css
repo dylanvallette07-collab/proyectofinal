@@ -10,15 +10,16 @@ body {
     font-family: arial, sans-serif;
     /*letra*/
     background-image: url(./vecteezy_beautiful-abstract-blue-background-for-use-in-design_36593880.JPG);
+    /*relativa*/
     
 }
 
 .cuerpo {
     display: flex;/*oranisa y distribulle*/
-    margin: 0 auto;
+    margin: 0 auto;/*centraliza los laterales*/
     margin-top: 1em;
     max-width: 950px;/*ancho max a la caja*/
-    background-color: rgb(0, 187, 255);
+    background-color: rgb(55, 202, 255);
     border-radius: 10px; 
     border: solid 5px #f7f701; 
 }
