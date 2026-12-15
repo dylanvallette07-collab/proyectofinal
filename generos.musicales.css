@@ -17,7 +17,7 @@ body {
 .cuerpo {
     display: flex;/*oranisa y distribulle*/
     margin: 0 auto;/*centraliza los laterales*/
-    margin-top: 1em;
+    margin-top: 1em;/*al titulo*/
     max-width: 950px;/*ancho max a la caja*/
     background-color: rgb(55, 202, 255);
     border-radius: 10px; 
